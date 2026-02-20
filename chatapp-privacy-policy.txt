@@ -1,0 +1,51 @@
+Privacy Policy and Disclaimer for ChatApp
+Effective Date: 2026-02-20
+
+1. Introduction
+This document applies to the ChatApp mobile application (the "App"), provided by ChatApp ("we," "us," or "our"). This App is strictly for internal, operational use by authorized personnel.
+
+By downloading, accessing, or using this App, you acknowledge and agree to the data practices and complete limitations of liability outlined below.
+
+2. Information We Collect
+To operate the App, we may collect the following information:
+
+User-Provided Information: Data you input into the App, such as login credentials, employee IDs, text entries, and submitted forms.
+
+Device and Usage Information: Device identifiers, OS versions, crash logs, and app interaction data.
+
+Android Permissions: The App may request access to Camera / Location / Storage strictly to facilitate the App’s core features. (Note: edit or remove permissions as needed).
+
+3. Why We Collect Your Data
+We collect and process your information for two explicit purposes:
+
+To Provide the Service: To ensure the App functions, authenticates you as a user, and executes its intended internal business features.
+
+To Improve the Service: To analyze crash logs, monitor technical performance, and enhance the App's future functionality and stability.
+
+4. No Expectation of Data Persistence or Availability
+The App is not a reliable data storage system. You should have no expectation that any data entered, processed, or stored within the App will be persistent, backed up, or consistently available.
+
+Data within the service may be lost, corrupted, or permanently deleted at any time without prior notice.
+
+The service itself may experience downtime, interruptions, or be discontinued entirely.
+
+You are solely responsible for keeping backup records of any critical business information outside of this App.
+
+5. Limitation of Liability and Security Disclaimer
+The App and its services are provided strictly on an "AS IS" and "AS AVAILABLE" basis. While we use the data to provide and improve the App, ChatApp assumes no responsibility and disclaims all liability for:
+
+The loss, deletion, or corruption of any data.
+
+The unavailability or operational failure of the App.
+
+Any unauthorized access to, or disclosure of, information transmitted through or stored by the App.
+
+Any direct, indirect, incidental, or consequential damages arising from your use of the App.
+
+By using the App, you expressly waive any claims against ChatApp regarding data loss, privacy breaches, or service interruptions.
+
+6. Data Sharing
+We do not sell your data. Information collected is kept within ChatApp and its authorized third-party infrastructure providers (e.g., cloud hosting) purely to facilitate the provision and improvement of the App.
+
+7. Changes to this Policy
+We reserve the right to modify this policy at any time. Continued use of the App signifies your acceptance of any revisions.
